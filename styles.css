@@ -80,7 +80,7 @@ h1 {
 }
 
 .nav-links a,
-.nav-contents {
+.nav-home {
     color: #555;
     text-decoration: none;
     font-size: 0.85rem;
@@ -90,7 +90,7 @@ h1 {
 }
 
 .nav-links a:hover,
-.nav-contents:hover {
+.nav-home:hover {
     color: #1a1a1a;
 }
 
@@ -102,7 +102,7 @@ h1 {
 }
 
 /* Shown in place of the section links on narrow screens */
-.nav-contents {
+.nav-home {
     display: none;
 }
 
@@ -115,7 +115,7 @@ main {
     flex: 1 0 auto;
 }
 
-/* ── Home: photo + table of contents ── */
+/* ── Home: photo + section list ── */
 .home-main {
     max-width: 1180px;
     padding: 2.5rem 1.5rem;
@@ -161,7 +161,6 @@ main {
 .toc ol {
     list-style: none;
     counter-reset: toc;
-    margin-top: 0.75rem;
     border-top: 1px solid #e5e5e5;
 }
 
@@ -468,7 +467,7 @@ footer {
         display: none;
     }
 
-    .nav-contents {
+    .nav-home {
         display: inline;
     }
 }
